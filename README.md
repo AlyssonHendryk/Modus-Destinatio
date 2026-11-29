@@ -1,6 +1,6 @@
 # Modus Destinatio
 
-**Sistema web de apoio à gestão de estoque e à logística interna de distribuidores de alimentos.**
+**Sistema web de apoio à gestão de estoque e à logística interna de pequenos armazéns.**
 
 O Modus Destinatio é um MVP acadêmico desenvolvido para organizar produtos, pedidos e operações de separação. A PA Alimentos é utilizada no trabalho como cenário fictício de referência.
 
@@ -164,4 +164,4 @@ npm start
 
 ## Contexto acadêmico
 
-Projeto desenvolvido como Trabalho de Graduação do curso de Análise e Desenvolvimento de Sistemas. O controle de lotes e datas de validade está previsto como melhoria futura.
+Projeto desenvolvido como Trabalho de Graduação do curso de Análise e Desenvolvimento de Sistemas. 
