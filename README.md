@@ -158,6 +158,9 @@ npm start
 ├── package.json      # Dependências e comandos do frontend
 └── requirements.txt  # Dependências do backend
 ```
+## Protótipo de interface
+
+[Visualizar o protótipo no Figma](https://www.figma.com/design/SvuKkjjMVlk8gfKqIV0kSN/TCC---Prototipa%C3%A7%C3%A3o?node-id=0-1&t=4wtqBYymIYi2rAKY-1)
 
 ## Contexto acadêmico
 
