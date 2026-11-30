@@ -69,7 +69,7 @@ O banco usa PostgreSQL no Supabase Cloud. O esquema identificado no projeto cont
 
 ## Diagramas e fontes
 
-As imagens dos artefatos estão em `docs/Artefatos/`. Os arquivos-fonte PlantUML ainda não foram incluídos: serão adicionados após a revisão dos diagramas para evitar publicar fontes de versões incompletas.
+As imagens dos artefatos estão em `docs/Artefatos/`. 
 
 ## Protótipo de interface
 
@@ -137,12 +137,6 @@ Inicie a API:
 python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
 ```
 
-A documentação interativa da API fica disponível em:
-
-```text
-http://127.0.0.1:8000/docs
-```
-
 ### 3. Iniciar o frontend
 
 Em outro PowerShell, na raiz do projeto:
@@ -201,4 +195,4 @@ npm start
 
 ## Contexto acadêmico
 
-Projeto desenvolvido como Trabalho de Graduação do curso de Análise e Desenvolvimento de Sistemas. O controle de lotes e datas de validade não integra a versão atual do MVP.
+Projeto desenvolvido como Trabalho de Graduação do curso de Análise e Desenvolvimento de Sistemas. 
